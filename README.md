@@ -2,9 +2,9 @@
 
 **A ping-pong computer game that you control with your muscles.**
 
-When a muscle contracts, it produces a small electrical signal called **EMG** (electromyography). In this project, we read this signal with sensors and use it to move the paddle in a ping-pong game. You tighten a muscle, and the paddle moves.
+When a muscle contracts, it produces a small electrical signal called **EMG** (electromyography). In this project, I read this signal with sensors and use it to move the paddle in a ping-pong game. You tighten a muscle, and the paddle moves.
 
-This was our final project for the **Vital Signals Laboratory** course at the University of Tehran. We tested the game with real EMG sensors during the course.
+This was my final project for the **Vital Signals Laboratory** course at the University of Tehran. We tested the game with real EMG sensors during the course.
 
 ![Gameplay](docs/game.png)
 
@@ -49,7 +49,7 @@ Every person's muscle signal is different. Before the game starts, the player re
 
 *The screenshots are from the real program, running with a simulated EMG signal.*
 
-## What we learned
+## What I learned
 
 - How to record EMG signals and why they are noisy
 - How to smooth a biological signal in real time
@@ -114,7 +114,6 @@ Some text in the menu still says "Keyboard" because this game was built from the
 | `emg_pong.py` | The final game, controlled with EMG |
 | `arduino/emg_stream/` | The Arduino code for the final game |
 | `emg_pong_keyboard.py` | The keyboard version |
-| `early_version/` | Our earlier two-channel game and its Arduino code |
 | `docs/` | Screenshots |
 
 **Built with:** Python, Pygame, Matplotlib, PySerial, Arduino
