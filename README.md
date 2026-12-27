@@ -4,7 +4,7 @@
 
 When a muscle contracts, it produces a small electrical signal called **EMG** (electromyography). In this project, I read this signal with sensors and use it to move the paddle in a ping-pong game. You tighten a muscle, and the paddle moves.
 
-This was my final project for the **Vital Signals Laboratory** course at the University of Tehran. We tested the game with real EMG sensors during the course.
+This was my final project for the Vital Signals Laboratory course at the School of Electrical and Computer Engineering, University of Tehran. We tested the game with real EMG sensors during the course.
 
 ![Gameplay](docs/game.png)
 
